@@ -350,7 +350,7 @@ data_prefix:
 data_dir:
 
 # Favicon, default to `favicon.ico`
-favicon: https://res.emptylight.cn/website/img/favicon-96.jpg
+favicon: https://res.emptylight.cn/share/website/favicon.jpg
 
 # Google analytics
 # ga: UA-00000000-0
